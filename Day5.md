@@ -8,4 +8,8 @@
    1. Go to "myRepository-newSite-Setting"
    2. Scroll down to "GitHub Pages"
    3. Source-"master branch"
+
+3.Prepare for show and tell
+
+4.Review for the quiz. :1st_place_medal: 
   
