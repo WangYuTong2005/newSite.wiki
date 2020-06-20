@@ -4,5 +4,8 @@
    3. .container { color:"white"; padding: 20px;}  `[div class="container"]`
    4. What tag opens a link in a new browser tab- `[a href="http://cnn.com" target="_blank"]cnn[/a]`
 
-2.
+2. GitHub pages
+   1. Go to "myRepository-newSite-Setting"
+   2. Scroll down to "GitHub Pages"
+   3. Source-"master branch"
   
