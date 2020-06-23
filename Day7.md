@@ -20,4 +20,15 @@ alert(cars[0]); //This will return 'BWM'
 ```
 Day 7
 
-1. 
+1. Learned how to test conditions and change the flow of your program (normally programs run sequential)
+   ```
+   x = 5;
+   if (x > 0) {
+      console.log("greater");
+   } else if (x < 0) {
+      console.log("lesser");
+   } else {
+      console.log("0");
+   }
+   ```
+   
