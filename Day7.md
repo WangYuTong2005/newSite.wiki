@@ -3,7 +3,9 @@
 https://github.com/WangYuTong2005/newSite/wiki/Day6
 
 1. Javascript only works in a browser within the `[script]`
+
 2. Javascript is the programming lamguage for the web
+
 3. List of data types
 
 ```
@@ -32,4 +34,6 @@ Day 7
       console.log("0");
    }
    ```
+
+2. Math in Javascript follows order of operations (BEDMAS - Brackets, Exponents, Division, Multiplication, )
    
