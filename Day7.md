@@ -1,1 +1,22 @@
+#Javascript Review
+
+https://github.com/WangYuTong2005/newSite/wiki/Day6
+
+1. Javascript only works in a browser within the `[script]`
+2. Javascript is the programming lamguage for the web
+3. List of data types
+
+```
+name = "X"; //This is a string variable
+age = "11"; //This is a string also
+
+myage = 11; //This is an integer, whole number (include negative number)
+pi = 3.14；//This is a float fractional number (include negative number)
+
+isOld = false; //Boolen data type
+
+
+```
+Day 7
+
 1. 
