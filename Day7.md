@@ -15,7 +15,8 @@ pi = 3.14；//This is a float fractional number (include negative number)
 
 isOld = false; //Boolen data type
 
-
+cars = ['BMW', 'Ford', 'GMC']; // Collection data type is called an array
+alert(cars[0]); //This will return 'BWM'
 ```
 Day 7
 
