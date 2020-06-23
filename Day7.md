@@ -21,6 +21,7 @@ alert(cars[0]); //This will return 'BWM'
 Day 7
 
 1. Learned how to test conditions and change the flow of your program (normally programs run sequential)
+   - you can have as many else if statements required
    ```
    x = 5;
    if (x > 0) {
