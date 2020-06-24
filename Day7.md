@@ -35,5 +35,7 @@ Day 7
    }
    ```
 
-2. Math in Javascript follows order of operations (BEDMAS - Brackets, Exponents, Division, Multiplication, )
-   
+2. Math in Javascript follows order of operations (BEDMAS - Brackets, Exponents, Division, Multiplication, Addision, Subtraction)
+
+3. Common math and comparision operations
+   - >, <, = (Assign a value to variable), == (Test equality), ! = (Not equal), * = (Multiply), / = (Division)   
