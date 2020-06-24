@@ -38,4 +38,28 @@ Day 7
 2. Math in Javascript follows order of operations (BEDMAS - Brackets, Exponents, Division, Multiplication, Addision, Subtraction)
 
 3. Common math and comparision operations
-   - >, <, = (Assign a value to variable), == (Test equality), ! = (Not equal), * = (Multiply), / = (Division)   
+   - >, <, = (Assign a value to variable), == (Test equality), ! = (Not equal), * = (Multiply), / = (Division)
+
+4. Inputbox & Submit
+   1. bodypart 
+      ```
+      <button class="inputbox" onclick="myfunction()">submit</button>
+      <input class="inputbox" id="myinput">
+      ``` 
+   2. scriptpart
+      ```
+      function myfunction() {
+          myinput = document.getElementById("myinput");
+          alert(myinput.value);
+          myinput.value = "";
+      }    
+      ```
+   3. CSSpart
+      ```  
+      .inputbox {
+        padding: 20px;
+        color:black;
+        background-color: #9bf6ff;
+        float:right;
+      }
+      ``` 
